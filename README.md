@@ -33,4 +33,4 @@ Ready to set up your own monitor? Head over to the official releases page to dow
 2. Configure your environment variables and Discord webhook URLs in the configuration file.
 3. Use the provided license key (`7HGA3-B27KL-5A6B5M`) to activate your 7-day trial period.
 4. Run the application and start receiving real-time alpha straight to your Discord server.
-                                                        
+                                                         
